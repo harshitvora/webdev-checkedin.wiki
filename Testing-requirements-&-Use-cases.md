@@ -1,3 +1,5 @@
+### Use cases:
+
 **Use Case 1 -**  
 user to user relation use case:    
 1) Login as an end user (eg. alice)
@@ -43,4 +45,4 @@ profile view
 2) You are redirected to user profile
 3) Switch between different tabs to see summary list of notifications, followers, bookmarks, reviews
 
-## Additional use cases:
+### Additional use cases:
