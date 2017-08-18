@@ -42,3 +42,5 @@ profile view
 1) Login as an end user (eg. alice)
 2) You are redirected to user profile
 3) Switch between different tabs to see summary list of notifications, followers, bookmarks, reviews
+
+## Additional use cases:
