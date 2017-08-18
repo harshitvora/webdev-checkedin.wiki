@@ -1,21 +1,38 @@
-Use Case 1 - Provide URL to GitHub Wiki with DETAILED Instructions to test user to user relation use case, e.g., user follows a user, user sends message to another user, user comments on the timeline of another user, etc. *
-Your answer
+Use Case 1 - user to user relation use case:    
+1) Login as an end user (eg. alice)
+2) Go to Following tab and click on search users
+3) Click on a users profile and click on "Follow" button
+4) Followers are displayed in user profile
 
-Use Case 2 - Provide URL to GitHub Wiki with DETAILED Instructions to test user to domain object use case, e.g., user likes/reviews/comments on a movie, etc. *
-Your answer
+Use Case 2 - user to domain object use case:  
+1) Login as an end user (eg. alice)
+2) Go to Search tab
+3) Search by place name/category and location
+4) Click on one of the results
+5) On this page you can "Bookmark" the venue
+6) Bookmarks are displayed in user profile
 
-Use Case 3 - Provide URL to GitHub Wiki with DETAILED Instructions to test domain object to domain object use case, e.g., add a song to a playlist, add events to a calendar, organize food items into a menu, etc. *
-Your answer
+Use Case 3 - domain object to domain object use case:  
+1) Login as an end user (eg. alice)
+2) Go to Search tab
+3) Search by place name/category and location
+4) Click on one of the results
+5) On this page you can create a review for the venue
+6) Reviews are displayed in on venue page or user profile
 
-Use Case 4 - Provide URL to GitHub Wiki with DETAILED Instructions to test searching a third party API and display summary results use case, e.g., search for movies, recipes, sports team, jobs, non profit organizations, and display a summarized list of results *
-Your answer
+Use Case 4 - searching a third party API:  
+1) Go to home page or search tab
+2) Enter place name and your desired location and search
+3) Or switch search mode, select category and search places near you
+4) Results are displayed according to response from the third party api
 
-Use Case 5 - Provide URL to GitHub Wiki with DETAILED Instructions to test detail view of a search result, e.g., click on a particular movie, recipe, sports team, job, non profit organization, and display a detailed view of the domain object that merges remote data from API with local data in local database *
-Your answer
+Use Case 5 - detail view of a search result
+1) Go to home page or search tab
+2) Enter place name and your desired location and search
+3) Or switch search mode, select category and search places near you
+4) Click on one of the results to navigate to details view
 
-Use Case 6 - Provide URL to GitHub Wiki with DETAILED Instructions to test profile view providing access to user information and access to all data related to the user, e.g., summary list of users being followed, summary list of articles/posts/reviews written by the user, etc.
-Your answer
-
-Any other use cases you want us to test
-Your answer
-
+Use Case 6 - profile view
+1) Login as an end user (eg. alice)
+2) You are redirected to user profile
+3) Switch between different tabs to see summary list of notifications, followers, bookmarks, reviews
