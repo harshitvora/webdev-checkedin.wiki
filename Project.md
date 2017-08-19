@@ -1,12 +1,3 @@
-
-
-**Problem statement:**
-There exists a need for a shared platform for users to search for interesting places and attractions, and for the place owners and managers to advertise their place and interact with their customers.
-
-**Solution:**
-This project is a platform for users to search for interesting places or events to visit nearby based on their location. The platform will make use of a geo-location API to retrieve the user location and filter results based on Foursquare API and Facebook events API. Users can check in at places and events. They can also rate or review these places or invite their friends to join them. Place owners and managers can maintain a profile for their place and interact with their customers.
-
-
 ## Human users:
 **Admin-**
 
